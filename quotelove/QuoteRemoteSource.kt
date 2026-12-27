@@ -11,8 +11,6 @@ import java.net.URL
 
 object QuoteRemoteSource {
 
-    // ⚠️ Проверьте, что этот файл существует и отдаёт JSON с цитатами.
-    // Например, любой публичный GitHub-repo с массивом {"citazione","autore"}.
     private const val URL_QUOTES =
         "https://timurpain.github.io/AfterglowApi/v1/quotes_global.json"
 
